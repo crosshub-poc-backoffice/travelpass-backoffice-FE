@@ -1,0 +1,24 @@
+# 데모 상품 사진 출처 (Wikimedia Commons)
+
+- demo-beppu-jigoku.jpg: Umi Jigoku (Sea Hell) in Beppu.jpg — Bpcon98 / CC0 — https://commons.wikimedia.org/wiki/File:Umi_Jigoku_(Sea_Hell)_in_Beppu.jpg
+- demo-beppu-bamboo.jpg: Oita jr oita sta takezaiku.jpg — 大分帰省中 / CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Oita_jr_oita_sta_takezaiku.jpg
+- demo-beppu-yukata.jpg: GIO - Women in yukata walking in Gion, Kyoto, Japan, 2015.jpg — Josep M. Gracia / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:GIO_-_Women_in_yukata_walking_in_Gion,_Kyoto,_Japan,_2015.jpg
+- demo-goto-church.jpg: DozakiTenshudoIriguchi GotoBus 20130608.jpg — Olegushka / CC0 — https://commons.wikimedia.org/wiki/File:DozakiTenshudoIriguchi_GotoBus_20130608.jpg
+- demo-goto-ferry.jpg: Ferryocean Gotoryokakusen.jpg — Olegushka / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ferryocean_Gotoryokakusen.jpg
+- demo-iki-jetfoil.jpg: Jetfoil (4179720990).jpg — KimonBerlin / CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Jetfoil_(4179720990).jpg
+- demo-iki-sea.jpg: 日本の渚百選 筒城浜.jpg — Ubuhouse / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B8%9A%E7%99%BE%E9%81%B8_%E7%AD%92%E5%9F%8E%E6%B5%9C.jpg
+- demo-yufuin-ryokan.jpg: View of Mount Yufudake and Yufuin Onsen Street in front of Yufuin Station.JPG — そらみみ / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:View_of_Mount_Yufudake_and_Yufuin_Onsen_Street_in_front_of_Yufuin_Station.JPG
+- demo-yufuin-onsen.jpg: Lake Kinrinko from west lakeside.JPG — そらみみ / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lake_Kinrinko_from_west_lakeside.JPG
+- demo-goto-car.jpg: Goto fukue ohhama.jpg — User:Kitty Cat_Ja / Public domain — https://commons.wikimedia.org/wiki/File:Goto_fukue_ohhama.jpg
+- more-jigokumushi.jpg: Beppu Umi-jigoku04n4272.jpg — 663highland / CC BY 2.5 — https://commons.wikimedia.org/wiki/File:Beppu_Umi-jigoku04n4272.jpg
+- more-tsushima.jpg: Izuhara, Tsushima-2.jpg — Saigen Jiro / CC0 — https://commons.wikimedia.org/wiki/File:Izuhara,_Tsushima-2.jpg
+- more-yufudake.jpg: Mount Yufudake and Yufuin Showa Museum.JPG — そらみみ / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mount_Yufudake_and_Yufuin_Showa_Museum.JPG
+- more-kusasenri.jpg: Kusasenri 2011-10 01.jpg — STA3816 / CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Kusasenri_2011-10_01.jpg
+- more-aso.jpg: Kusasenri Winter.JPG — Hide1228 / CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Kusasenri_Winter.JPG
+- more-inasayama.jpg: Nagasaki, viewed from Mount Inasayama; January 2013.jpg — Konstantin Leonov | GONE. RIP FLICKR. | http://oldstable.org/ | https://twitter.com/k_oldstable from Hokkaido, Japan / CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Nagasaki,_viewed_from_Mount_Inasayama;_January_2013.jpg
+- more-hashima.jpg: Hashima, Nagasaki, Japan, 20240814 1421 3378.jpg — Jakub Hałun / CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Hashima,_Nagasaki,_Japan,_20240814_1421_3378.jpg
+- more-sakurajima-ferry.jpg: Sakurajima ferry.jpg — NMaia / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Sakurajima_ferry.jpg
+- more-sakurajima.jpg: 2025-09-08 Sakurajima Sunrise.jpg — The Modern Polymath / CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025-09-08_Sakurajima_Sunrise.jpg
+- more-takachiho.jpg: Takachiho Gorge, Takachiho (9584453595).jpg — Kzaral / CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Takachiho_Gorge,_Takachiho_(9584453595).jpg
+- more-ureshino.jpg: Tea Tree.jpg — STA3816 / CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tea_Tree.jpg
+- more-greentea.jpg: Green tea - 緑茶 - Flickr - Kanko.jpg — Kanko* from Nagasaki, Japan / CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Green_tea_-_%E7%B7%91%E8%8C%B6_-_Flickr_-_Kanko.jpg
