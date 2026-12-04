@@ -16,6 +16,7 @@ import { useSession } from '@/lib/role-context'
 import { PageTabs } from '@/components/page-tabs'
 import type { PartnerRow } from '@/lib/server/partners/service'
 import { formatJstDate } from '@/lib/datetime'
+import { orgName as localOrgName } from '@/lib/org-name'
 
 type Org = { id: string; name: string }
 
@@ -154,7 +155,7 @@ export function PartnersView({
                       <td>
                         <span className={`status ${p.proxyAffiliateId ? 'status-review' : 'status-live'}`}>
                           <i />
-                          {p.proxyAffiliateId ? t('partners.proxy', { name: p.proxyAffiliateName ?? '' }) : t('partners.direct')}
+                          {p.proxyAffiliateId ? t('partners.proxy', { name: localOrgName(p.proxyAffiliateName, locale) }) : t('partners.direct')}
                         </span>
                       </td>
                       <td>{p.managerName ?? '-'}</td>
@@ -331,6 +332,7 @@ function PartnerForm({
     if (state.saved) onSaved()
   }, [state.saved, onSaved])
 
+  const locale = useLocale()
   // 오류로 돌아오면 보낸 값, 아니면 지금 값으로 채운다
   const v: Partial<PartnerFormValues> = state.values ?? {
     name: partner?.name,
@@ -353,7 +355,7 @@ function PartnerForm({
   // 연맹은 운영방식을 못 바꾼다 (자기 대행 업체로만 등록)
   const operationText = partner
     ? partner.proxyAffiliateId
-      ? t('partners.proxy', { name: partner.proxyAffiliateName ?? '' })
+      ? t('partners.proxy', { name: localOrgName(partner.proxyAffiliateName, locale) })
       : t('partners.direct')
     : t('partners.proxy', { name: orgName ?? '' })
 
