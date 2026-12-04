@@ -272,9 +272,9 @@ select:disabled { opacity: .55; cursor: not-allowed; }
 .guide-faq summary { cursor: pointer; font-weight: 700; font-size: 13.5px; }
 .guide-faq details p { margin: 8px 0 0; font-size: 13px; color: #585b56; line-height: 1.7; white-space: pre-wrap; }
 
-/* ── 상품 목록 카드 (VELTRA 상품 목록처럼 사진이 위에 크게, 화면 폭에 따라 2~4열) ── */
-.pcards { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
-@media (min-width: 1500px) { .pcards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* ── 상품 목록 카드 (VELTRA 상품 목록처럼 사진이 위에 크게, PC는 5열 고정, 휴대폰만 2열) ── */
+.pcards { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 720px) { .pcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .pcard { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #fff; transition: border-color .15s, box-shadow .15s, transform .15s; }
 .pcard:hover { border-color: #f1d4c5; box-shadow: 0 10px 26px #0000000f; transform: translateY(-2px); }
 .pcard-thumb { width: 100%; aspect-ratio: 4 / 3; border: 0; padding: 0; background: #fbe9df; color: #d36e43; display: grid; place-items: center; cursor: pointer; overflow: hidden; }
